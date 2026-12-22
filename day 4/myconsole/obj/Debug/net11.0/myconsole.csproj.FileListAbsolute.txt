@@ -1,0 +1,17 @@
+C:\lab\day 4\myconsole\bin\Debug\net11.0\myconsole.exe
+C:\lab\day 4\myconsole\bin\Debug\net11.0\myconsole.deps.json
+C:\lab\day 4\myconsole\bin\Debug\net11.0\myconsole.runtimeconfig.json
+C:\lab\day 4\myconsole\bin\Debug\net11.0\myconsole.runtimeconfig.dev.json
+C:\lab\day 4\myconsole\bin\Debug\net11.0\myconsole.dll
+C:\lab\day 4\myconsole\bin\Debug\net11.0\myconsole.pdb
+C:\lab\day 4\myconsole\obj\Debug\net11.0\myconsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\lab\day 4\myconsole\obj\Debug\net11.0\myconsole.AssemblyInfoInputs.cache
+C:\lab\day 4\myconsole\obj\Debug\net11.0\myconsole.AssemblyInfo.cs
+C:\lab\day 4\myconsole\obj\Debug\net11.0\myconsole.csproj.CoreCompileInputs.cache
+C:\lab\day 4\myconsole\obj\Debug\net11.0\myconsole.dll
+C:\lab\day 4\myconsole\obj\Debug\net11.0\refint\myconsole.dll
+C:\lab\day 4\myconsole\obj\Debug\net11.0\myconsole.pdb
+C:\lab\day 4\myconsole\obj\Debug\net11.0\myconsole.genruntimeconfig.cache
+C:\lab\day 4\myconsole\obj\Debug\net11.0\ref\myconsole.dll
+C:\lab\day 4\myconsole\obj\Debug\net11.0\myconsole.csproj.Up2Date
+C:\lab\day 4\myconsole\obj\Debug\net11.0\myconsole.sourcelink.json
